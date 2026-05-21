@@ -20,3 +20,11 @@ def calcular_cantidad_a_pedir(stock_actual, stock_minimo):
 print("=== LISTA DE PEDIDOS REQUERIDOS ===")
 print(f"{'Artículo':<15} | {'Cantidad a Pedir':<15}")
 print("-" * 35)
+
+
+# bucle y asignacion de datos de las poscisiones 
+for articulo in inventario:
+   
+    nombre = articulo[1]
+    stock_act = articulo[2]
+    stock_min = articulo[3]
