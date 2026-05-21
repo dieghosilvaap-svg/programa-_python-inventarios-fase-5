@@ -28,3 +28,6 @@ for articulo in inventario:
     nombre = articulo[1]
     stock_act = articulo[2]
     stock_min = articulo[3]
+
+# Llamada a la función para calcular el pedido
+    cantidad_pedido = calcular_cantidad_a_pedir(stock_act, stock_min)
