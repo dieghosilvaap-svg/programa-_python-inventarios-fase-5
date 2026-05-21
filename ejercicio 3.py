@@ -15,3 +15,8 @@ def calcular_cantidad_a_pedir(stock_actual, stock_minimo):
         return stock_minimo - stock_actual
     else:
         return 0
+
+# 3. Salida: Imprimir la lista de pedidos y alinea ordenadamente
+print("=== LISTA DE PEDIDOS REQUERIDOS ===")
+print(f"{'Artículo':<15} | {'Cantidad a Pedir':<15}")
+print("-" * 35)
