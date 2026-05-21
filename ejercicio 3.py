@@ -31,3 +31,8 @@ for articulo in inventario:
 
 # Llamada a la función para calcular el pedido
     cantidad_pedido = calcular_cantidad_a_pedir(stock_act, stock_min)
+
+    # Imprimir resultado final
+    
+    
+    print(f"{nombre:<15} | {cantidad_pedido:<15}")
